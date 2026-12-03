@@ -107,7 +107,7 @@
   }
   .promo .promo-icon{font-size:26px;display:block;margin-bottom:8px;}
   .promo h3{font-family:var(--font-display);font-size:16px;margin:0 0 6px;color:var(--text);}
-  .promo p{color:var(--text-faint);font-size:13px;margin:0 auto;max-width:320px;}.promo{transition:transform .3s cubic-bezier(.22,1,.36,1), border-color .3s, box-shadow .3s;}.promo:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:0 14px 32px rgba(74,143,255,.14);}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1);}.reveal-in{opacity:1;transform:translateY(0);}.visit-counter{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 14px;border-radius:100px;border:1px solid var(--border-strong);background:var(--bg-card);font-size:12.5px;color:var(--text-faint);transition:transform .25s cubic-bezier(.22,1,.36,1), border-color .25s, box-shadow .25s;}.visit-counter:hover{transform:translateY(-2px);border-color:var(--primary);box-shadow:0 8px 20px rgba(74,143,255,.15);}.visit-counter .vc-dot{width:7px;height:7px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.2);display:inline-block;animation:vcPulse 2s ease-in-out infinite;}@keyframes vcPulse{0%,100%{opacity:1;}50%{opacity:.4;}}.visit-counter strong{color:var(--text);font-weight:700;}
+  .promo p{color:var(--text-faint);font-size:13px;margin:0 auto;max-width:320px;}.promo{transition:transform .3s cubic-bezier(.22,1,.36,1), border-color .3s, box-shadow .3s;}.promo:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:0 14px 32px rgba(74,143,255,.14);}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1);}.reveal-in{opacity:1;transform:translateY(0);}.visit-counter{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 14px;border-radius:100px;border:1px solid var(--border-strong);background:var(--bg-card);font-size:12.5px;color:var(--text-faint);transition:transform .25s cubic-bezier(.22,1,.36,1), border-color .25s, box-shadow .25s;}.visit-counter:hover{transform:translateY(-2px);border-color:var(--primary);box-shadow:0 8px 20px rgba(74,143,255,.15);}.visit-counter .vc-dot{width:7px;height:7px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.2);display:inline-block;animation:vcPulse 2s ease-in-out infinite;}.visit-counter--hero{margin:22px auto 0;font-size:15px;padding:10px 22px;border:1px solid var(--primary);background:linear-gradient(135deg,rgba(74,143,255,.10),rgba(255,63,176,.10));box-shadow:0 8px 24px rgba(74,143,255,.16);}.visit-counter--hero strong{color:var(--primary);font-size:17px;}.visit-counter--hero:hover{border-color:var(--magenta);box-shadow:0 10px 28px rgba(255,63,176,.20);}@keyframes vcPulse{0%,100%{opacity:1;}50%{opacity:.4;}}.visit-counter strong{color:var(--text);font-weight:700;}
 
   /* título da secção de ferramentas */
   .section-title-wrap{margin:52px 0 4px;text-align:center;}
@@ -221,6 +221,7 @@
     <span class="eyebrow">Tutoriais de IA para professores</span>
     <h1>Todas as ferramentas,<br><span>num só lugar</span></h1>
     <p>Guias práticos, passo a passo, para usar inteligência artificial na sala de aula — escolhe uma ferramenta abaixo.</p>
+    <div class="visit-counter visit-counter--hero" id="visitCounter" aria-label="Contador de visitas"><span class="vc-dot"></span><span>👀 <strong id="vcNum">—</strong> visitas ao site</span></div>
   </section>
 
   <!--
@@ -462,7 +463,7 @@
 <footer class="site-footer">
   <div class="container">
     <p>TechForYou · Fátima Diogo</p>
-    <p class="footer-sub">Tutoriais de Inteligência Artificial para professores</p><div class="visit-counter" id="visitCounter" aria-label="Contador de visitas"><span class="vc-dot"></span><span>👀 <strong id="vcNum">—</strong> visitas ao site</span></div>
+    <p class="footer-sub">Tutoriais de Inteligência Artificial para professores</p>
   </div>
 </footer>
 
